@@ -15,7 +15,7 @@ terraform {
   }
 
   backend "gcs" {
-    bucket = "comite-popular-tech-terraform"
+    bucket = "comite-popular-tech-terraform-ct"
     prefix = "secoes"
   }
 }
